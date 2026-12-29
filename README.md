@@ -19,7 +19,7 @@ Sensor integration, data acquisition, calibration and sensor fusion for AI-power
 - Arduino IDE
 - Visual Studio Code
 - Git and GitHub
-- DVC and Google Drive (planned)
+- DVC and Google Drive
 
 ## Related Projects
 

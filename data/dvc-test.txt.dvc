@@ -1,0 +1,5 @@
+outs:
+- md5: 34110f0b44dc16428fac281d0282c234
+  size: 28
+  hash: md5
+  path: dvc-test.txt
