@@ -1,2 +1,37 @@
-# PaMiLoCELL-AR4-MK5
-Custom mechanical designs, 3D-printable accessories and robotic integration solutions for the Annin Robotics AR4-MK5 developed by PaMiLoLAB.
+# PaMiLoCELL-Sensors
+
+Sensor integration, data acquisition, calibration and sensor fusion for AI-powered robotic waste sorting and autonomous grasping.
+
+## Project Scope
+
+- Sensor selection and characterization.
+- Arduino and Teensy integration.
+- Data acquisition and signal processing.
+- Sensor calibration and validation.
+- Sensor fusion with PaMiLoCELL-Vision.
+- Object identification and material classification.
+- Robotic grasping support.
+- Experimental testing and dataset management.
+
+## Development Environment
+
+- Python
+- Arduino IDE
+- Visual Studio Code
+- Git and GitHub
+- DVC and Google Drive (planned)
+
+## Related Projects
+
+- [PaMiLoCELL-Vision](https://github.com/PaMiLoLAB/PaMiLoCELL-Vision)
+- [PaMiLoCELL-Joint-Dynamics-Analysis](https://github.com/PaMiLoLAB/PaMiLoCELL-Joint-Dynamics-Analysis)
+
+## Licensing
+
+The MIT License is planned for original and independently developed PaMiLoLAB software and documentation.
+
+Third-party software, hardware designs and documentation remain subject to their respective licenses.
+
+## Website
+
+https://pamilolab.it
