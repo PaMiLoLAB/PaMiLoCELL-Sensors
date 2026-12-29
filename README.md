@@ -28,7 +28,7 @@ Sensor integration, data acquisition, calibration and sensor fusion for AI-power
 
 ## Licensing
 
-The MIT License is planned for original and independently developed PaMiLoLAB software and documentation.
+Original and independently developed PaMiLoLAB software and documentation are licensed under the [MIT License](LICENSE).
 
 Third-party software, hardware designs and documentation remain subject to their respective licenses.
 
